@@ -1,0 +1,358 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #4a2c2a;
+    font-family: "Poppins", sans-serif;
+}
+
+
+.menu {
+    width: 100%;
+    background-color: #f3ece4;
+    border-bottom: 2px solid #c5b29d;
+    padding: 12px 25px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    z-index: 999;
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.menu-img {
+    width: 50px;
+    height: 50px;
+    border-radius: 15px;
+}
+
+.text-menu {
+    font-size: 25px;
+    font-weight: bold;
+    color: #4a2c2a;
+   
+    
+}
+
+
+
+
+
+.nave {
+    display: flex;
+    gap: 25px;
+    list-style: none;
+    flex-wrap: wrap;
+}
+
+.nave li a {
+    text-decoration: none;
+    font-weight: 600;
+    color: #4a2c2a;
+    transition: 0.3s;
+}
+
+.nave li a:hover {
+    color: #8a5b3d;
+}
+
+.Home {
+    height: 100vh;
+    background-image: url('https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    margin-top: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home-butt {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.butto {
+    background-color: #4a2c2a;
+    border: 2px solid #f3ece4;
+    padding: .9rem 1.4rem;
+    border-radius: .8rem;
+}
+
+.butto a {
+    text-decoration: none;
+    font-weight: 600;
+    color: white;
+    font-size: 1rem;
+}
+
+/* SOBRE */
+.sobre {
+    margin: 3.5rem 1.5rem;
+    color: white;
+    font-size: 1.25rem;
+    line-height: 1.6rem;
+}
+
+.local {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 1.8rem;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.local-text {
+    font-size: 28px;
+    font-weight: bold;
+    color: #ffffff;
+}
+
+.loca-img {
+    width: 420px;
+    max-width: 100%;
+    border-radius: 1.5rem;
+}
+
+
+.card {
+    max-width: 950px;
+    margin: 60px auto;
+    padding: 34px;
+    background-color: #8a5b3d;
+    border-radius: 1rem;
+}
+
+.card-titu {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.title {
+    font-size: 42px;
+    color: #c5b29d;
+}
+
+.subtitle {
+    margin-top: 5px;
+    letter-spacing: 1px;
+    color: #c5b29d;
+    font-size: 14px;
+}
+
+.seal {
+    border: 2px solid #c5b29d;
+    padding: 10px;
+    border-radius: 50%;
+    color: white;
+    font-size: 13px;
+}
+
+.layout {
+    display: grid;
+    grid-template-columns: 1fr 260px;
+    gap: 22px;
+    margin-top: 25px;
+}
+
+.tituo {
+    color: #c5b29d;
+    font-size: 22px;
+    margin-bottom: 10px;
+    border-bottom: 2px solid;
+    width: fit-content;
+    padding-bottom: 5px;
+}
+
+.item {
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 1px dashed white;
+    padding: 6px 0;
+    font-size: 15px;
+    color: white;
+}
+
+.images {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.images img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+
+/* ============================
+        FOOTER ESTILIZADO
+============================ */
+
+.footer {
+    background: #2e2a28; /* cor mais suave e elegante */
+    color: #f3e0c7;      /* tom creme suave */
+    padding: 50px 20px;
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 40px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.footer-col {
+    flex: 1 1 200px;
+}
+
+.footer-col h3,
+.footer-col h4 {
+    margin-bottom: 15px;
+    color: #d8b88b;
+    font-weight: 600;
+}
+
+.footer-col p {
+    margin: 6px 0;
+    color: #f3e0c7;
+}
+
+.footer-copy {
+    text-align: center;
+    margin-top: 30px;
+    padding-top: 15px;
+    border-top: 1px solid #5a5048;
+    font-size: 14px;
+    color: #d3cbbd;
+}
+
+
+.icon-line {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 6px 0;
+}
+
+.icon-line img {
+    width: 22px;
+    filter: brightness(1);
+}
+
+.footer-col p a {
+    color: #f3e0c7;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-col p a:hover {
+    color: #d8b88b;
+}
+
+
+@media (max-width: 700px) {
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    .footer-col {
+        margin-bottom: 20px;
+    }
+}
+
+
+
+/* ===============================
+   RESPONSIVIDADE REAL
+==================================*/
+
+/* Até 850px (tablet) */
+@media (max-width: 850px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .images {
+        flex-direction: row;
+        justify-content: space-between;
+    }
+
+    .images img {
+        width: 32%;
+    }
+}
+
+/* Até 600px (celulares) */
+@media (max-width: 600px) {
+
+    /* Menu */
+    .menu {
+        flex-direction: column;
+        gap: 12px;
+        padding: 12px;
+    }
+
+    .nave {
+        gap: 10px;
+        justify-content: center;
+        font-size: 14px;
+    }
+
+    .text-menu {
+        font-size: 20px;
+    }
+
+    /* Home */
+    .Home {
+        margin-top: 130px;
+    }
+
+    .home-butt button {
+        font-size: 0.9rem;
+    }
+
+    /* Sobre */
+    .local {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+    }
+
+    /* Cardápio */
+    .title {
+        font-size: 34px;
+        text-align: center;
+    }
+
+    .card-titu {
+        flex-direction: column;
+        gap: 12px;
+        text-align: center;
+    }
+
+    /* Footer */
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+        gap: 25px;
+    }
+}
